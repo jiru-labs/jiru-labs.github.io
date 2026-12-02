@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>ProofKey — Alternativa privada a Grammarly, con tu propia clave</title>
-<meta name="description" content="Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea y reescrituras, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.">
+<meta name="description" content="Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea, reescrituras y traducción, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.">
 <link rel="canonical" href="https://jirulabs.com/proofkey/">
 <link rel="alternate" hreflang="es" href="https://jirulabs.com/proofkey/">
 <link rel="alternate" hreflang="en" href="https://jirulabs.com/en/proofkey/">
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Jiru Labs">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="ProofKey — Alternativa privada a Grammarly, con tu propia clave">
-<meta property="og:description" content="Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea y reescrituras, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.">
+<meta property="og:description" content="Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea, reescrituras y traducción, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.">
 <meta property="og:url" content="https://jirulabs.com/proofkey/">
 <meta property="og:image" content="https://jirulabs.com/og-es.png">
 <meta property="og:image:type" content="image/png">
@@ -29,7 +29,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico" sizes="32x32">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ProofKey","url":"https://jirulabs.com/proofkey/","description":"Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea y reescrituras, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.","inLanguage":"es","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://opensource.org/licenses/MIT","installUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","downloadUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","sameAs":["https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","https://microsoftedge.microsoft.com/addons/detail/proofkey/injbhjhfppbonpnnbblclcanmfbjkema","https://github.com/jiru-labs/proofkey"],"image":"https://jirulabs.com/proofkey-icon-512.png","screenshot":["https://jirulabs.com/proofkey-screenshot-1.png","https://jirulabs.com/proofkey-screenshot-2.png","https://jirulabs.com/proofkey-screenshot-3.png","https://jirulabs.com/proofkey-screenshot-4.png"],"publisher":{"@type":"Organization","@id":"https://jirulabs.com/#org","name":"Jiru Labs","url":"https://jirulabs.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ProofKey","url":"https://jirulabs.com/proofkey/","description":"Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea, reescrituras y traducción, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.","inLanguage":"es","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://opensource.org/licenses/MIT","installUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","downloadUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","sameAs":["https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","https://microsoftedge.microsoft.com/addons/detail/proofkey/injbhjhfppbonpnnbblclcanmfbjkema","https://github.com/jiru-labs/proofkey"],"image":"https://jirulabs.com/proofkey-icon-512.png","screenshot":["https://jirulabs.com/proofkey-screenshot-1.png","https://jirulabs.com/proofkey-screenshot-2.png","https://jirulabs.com/proofkey-screenshot-3.png","https://jirulabs.com/proofkey-screenshot-4.png"],"publisher":{"@type":"Organization","@id":"https://jirulabs.com/#org","name":"Jiru Labs","url":"https://jirulabs.com/"}}</script>
 <style>
   :root {
     --bg:#f6f2ea; --surface:#fffcf7; --ink:#1c1a17; --ink-soft:#4d4943; --ink-faint:#666158;
@@ -298,6 +298,7 @@
       <li>Subraya errores de gramática, ortografía y estilo mientras escribes, con un contador.</li>
       <li>Una tarjeta en cada subrayado: aplicar la corrección, pedir al modelo que la explique, ignorarla o añadir la palabra a tu diccionario.</li>
       <li>Nueve acciones sobre el texto seleccionado, desde el menú contextual o un atajo: corregir gramática, mejorar la redacción, hacerlo profesional, hacerlo cercano, simplificar, resumir, ampliar, convertir en viñetas, traducir.</li>
+      <li>Traducir a cualquier idioma desde el menú contextual, desde la 0.1.30: primero el tuyo por defecto, luego los cuatro últimos que elegiste y después 24 idiomas comunes. Sobre texto que no se puede editar, como una página web, el resultado se abre en un panel junto a la selección, con un botón para copiarlo.</li>
       <li>Un perfil de escritura que el modelo ve en cada petición: tu guía de estilo, palabras que nunca debe marcar, tu lengua materna, el idioma de las explicaciones.</li>
       <li>Un proveedor de respaldo, desde la 0.1.26: marca Backup en un segundo proveedor, un modelo local detrás de una clave en la nube o al revés, y ProofKey lo prueba cuando el activo falla, y te dice cuál falló. La revisión en vivo no lo usa (desde la 0.1.29): envía texto en cada pausa, así que solo lo recibe el proveedor que elegiste.</li>
     </ul>
