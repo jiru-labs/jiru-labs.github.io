@@ -254,9 +254,9 @@
   <main id="main">
 
   <section class="policy">
-<!-- from https://github.com/jiru-labs/proofkey/blob/17fbb1d/PRIVACY.md -->
+<!-- from https://github.com/jiru-labs/proofkey/blob/f763aff/PRIVACY.md -->
 <div class="markdown-heading"><h1 class="heading-element">Privacy Policy</h1><a id="user-content-privacy-policy" class="anchor" aria-label="Permalink: Privacy Policy" href="#privacy-policy"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><strong>Last updated: 23 November 2026</strong></p>
+<p><strong>Last updated: 1 December 2026</strong></p>
 <p>ProofKey is a browser extension published by Jiru Labs. This policy describes
 what it does with your data. It is short because the extension does very little.</p>
 <div class="markdown-heading"><h2 class="heading-element">The short version</h2><a id="user-content-the-short-version" class="anchor" aria-label="Permalink: The short version" href="#the-short-version"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -275,9 +275,12 @@ local model such as Ollama, nothing leaves your machine at all.</p>
 ProofKey uses the language model Chrome keeps on your computer. Your text is
 handed to Chrome on the same machine and the check runs there; ProofKey makes no
 network request for it. Chrome downloads that model once, from Google, when you
-click <strong>Download model</strong>. What Chrome itself records about the download or about
-using its model is governed by Google's Chrome privacy notice, not by this
-policy.</p>
+click <strong>Download model</strong>. Translate on this connection (since version 0.1.30)
+uses Chrome's on-device translator the same way:
+your text goes to Chrome on the same machine, and Chrome downloads each
+language pair once, from Google, the first time it is used. What Chrome itself
+records about the downloads or about using its model and translator is governed
+by Google's Chrome privacy notice, not by this policy.</p>
 <p><strong>A model inside the browser sends nothing either</strong> (since version 0.1.11). For browsers without Chrome's model, such as Brave, ProofKey can
 run a language model itself, on your computer's GPU. Your text never leaves the
 browser for it. The model's files are downloaded once — 2.4 GB, from
@@ -398,7 +401,7 @@ Face like any visit.</li>
 <tbody>
 <tr>
 <td><code>storage</code></td>
-<td>To keep the settings listed above on your device</td>
+<td>To keep the settings listed above on your device (plus an ephemeral random session UUID in <code>chrome.storage.session</code>, cleared on browser close, when using OpenCode Go's required <code>x-opencode-session</code> header)</td>
 </tr>
 <tr>
 <td><code>contextMenus</code></td>
@@ -418,7 +421,7 @@ Face like any visit.</li>
 </tr>
 <tr>
 <td>Host permissions</td>
-<td>Requested <strong>per site, by you</strong>, and only for the sites where you want live checking or per-action shortcuts. Not requested up front and not granted for all sites</td>
+<td>Requested <strong>per origin, by you</strong>: for the API endpoint you configure, for loopback local model servers when you click "Find a model on this computer", for sites where you turn on live checking or per-action shortcuts, and for cross-origin editor frames you allow. Not requested up front and not granted for all sites</td>
 </tr>
 </tbody>
 </table>
