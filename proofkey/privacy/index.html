@@ -254,9 +254,9 @@
   <main id="main">
 
   <section class="policy">
-<!-- from https://github.com/jiru-labs/proofkey/blob/f763aff/PRIVACY.md -->
+<!-- from https://github.com/jiru-labs/proofkey/blob/f479c61/PRIVACY.md -->
 <div class="markdown-heading"><h1 class="heading-element">Privacy Policy</h1><a id="user-content-privacy-policy" class="anchor" aria-label="Permalink: Privacy Policy" href="#privacy-policy"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><strong>Last updated: 1 December 2026</strong></p>
+<p><strong>Last updated: 19 December 2026</strong></p>
 <p>ProofKey is a browser extension published by Jiru Labs. This policy describes
 what it does with your data. It is short because the extension does very little.</p>
 <div class="markdown-heading"><h2 class="heading-element">The short version</h2><a id="user-content-the-short-version" class="anchor" aria-label="Permalink: The short version" href="#the-short-version"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -340,11 +340,18 @@ sent anywhere.
 One note points to the report forms: its <strong>Report</strong> button opens GitHub's site
 report form in a new tab, with only the ProofKey version filled in — not the
 page you were on. Nothing is sent unless you submit that form yourself.</p>
+<p>Also in <code>chrome.storage.local</code> (since 0.1.33): local request and token counts
+per connection (today and all time) and the most recent live-check error
+message (<code>src/core/usage.ts</code>). They exist only to be shown inside the toolbar
+popup so you can see what your own key is spending and why live checking
+stopped; <strong>Reset</strong> in the popup clears them, and they are never synced or sent
+anywhere.</p>
 <p>Nothing is stored anywhere else. Uninstalling the extension removes it.</p>
 <div class="markdown-heading"><h2 class="heading-element">What ProofKey does not do</h2><a id="user-content-what-proofkey-does-not-do" class="anchor" aria-label="Permalink: What ProofKey does not do" href="#what-proofkey-does-not-do"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>No telemetry, analytics, crash reporting, or usage statistics. The one count
-described above stays on your device and is only read by ProofKey itself.</li>
+<li>No telemetry, analytics, crash reporting, or usage statistics sent anywhere.
+The local counts described above stay on your device and are only read by
+ProofKey itself.</li>
 <li>No advertising, and no data sold, rented, or shared with third parties.</li>
 <li>No reading of pages you have not enabled it on.</li>
 <li>No collection of browsing history, credentials, or form data.</li>

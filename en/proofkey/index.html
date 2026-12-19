@@ -296,7 +296,8 @@
     <h2>What it does</h2>
     <ul class="plain">
       <li>Underlines grammar, spelling and style issues as you type, with a badge counting them.</li>
-      <li>A card on each underline: apply the fix, ask the model to explain it, ignore it, or add the word to your dictionary.</li>
+      <li>A card on each underline: apply the fix, ask the model to explain it, ignore it, add the word to your dictionary, or apply every cached suggestion at once with Undo (since 0.1.33).</li>
+      <li>A toolbar popup, since 0.1.33: switch your active provider in one click, toggle live checking for the current site and automatic spelling correction, see the most recent live-check error instead of underlines going silent, and see local-only request and token counts (stored only on this computer, with Reset).</li>
       <li>Nine actions on selected text, from the right-click menu or a keyboard shortcut: fix grammar, improve writing, make professional, make friendly, simplify, summarize, expand, convert to bullet points, translate.</li>
       <li>Translate to any language from the right-click menu, since 0.1.30: your default first, then your last four picks, then 24 common languages. On text you cannot edit, such as a web page, the result opens in a panel beside the selection with a Copy button.</li>
       <li>A writing profile the model sees on every request: your style guide, words it must never flag, your first language, the language you want explanations in.</li>
@@ -340,7 +341,7 @@
     </ol>
     <div class="note">
       <p>On a free key the provider may use what you send to improve its models. Check the terms of the provider you pick before pasting anything sensitive.</p>
-      <p>When a daily cap is hit, live checking goes quiet instead of showing an error. The actions still tell you what went wrong.</p>
+      <p>When a daily cap is hit, live checking stops underlining; since 0.1.33 the toolbar popup shows the last error until the next check succeeds, and quick actions still tell you what went wrong.</p>
     </div>
   </section>
 
