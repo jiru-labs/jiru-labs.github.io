@@ -271,7 +271,7 @@
       </span>
     </nav>
     <h1>Ayuda privada para escribir, al estilo Grammarly. Tu clave, tu proveedor, tu texto.</h1>
-    <p class="lede">ProofKey es una extensión de Chrome gratuita y de código abierto. Subraya los errores mientras escribes y reescribe a petición, como hace Grammarly. La diferencia es adónde va el texto: solo al proveedor de IA que configures con tu propia clave de API, o a un modelo que corra en tu propia máquina. En Google Chrome no necesita ninguna de las dos cosas: arranca con el modelo que Chrome guarda en tu ordenador, sin clave y sin cuenta. No hay ningún servidor nuestro en medio.</p>
+    <p class="lede">ProofKey es una extensión de Chrome gratuita y de código abierto. Subraya los errores mientras escribes y reescribe a petición, como hace Grammarly. La diferencia es adónde va el texto: solo al proveedor de IA que configures con tu propia clave de API, o a un modelo que corra en tu propia máquina. En Google Chrome no necesita ninguna de las dos cosas: puede usar el modelo que Chrome descarga una vez en tu ordenador, sin clave y sin cuenta. No hay ningún servidor nuestro en medio.</p>
     <div class="cta">
       <a class="primary" href="https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc">Instalar desde Chrome Web Store</a>
       <a href="https://microsoftedge.microsoft.com/addons/detail/proofkey/injbhjhfppbonpnnbblclcanmfbjkema">Para Microsoft Edge</a>
@@ -331,14 +331,14 @@
     <p class="soft">En Google Chrome no hay nada en lo que registrarse. Settings se abre al instalar y hace una sola pregunta: elige «Free, on this computer» para el modelo integrado de Chrome.</p>
     <ol class="plain">
       <li>En la tarjeta Chrome built-in AI, pulsa Download model. Chrome lo descarga una vez, unos 4 GB.</li>
-      <li>Cuando la tarjeta diga Ready, abre cualquier sitio con un cuadro de texto, permite ProofKey en él desde el botón de la barra y escribe una frase con errores.</li>
+      <li>Cuando la tarjeta diga Ready, abre cualquier sitio con un cuadro de texto, pulsa el icono de ProofKey, activa Live checking en ese sitio y escribe una frase con errores. Keep on after reload hace que siga activa.</li>
     </ol>
-    <p class="soft">Ese modelo es más pequeño que los de la nube, así que ProofKey le ofrece la corrección en vivo y Fix grammar, las dos que salieron bien en las mediciones, y guarda el resto de acciones para un proveedor con clave. En Brave, pulsa Run a model inside this browser en la misma tarjeta: una descarga de 2,4 GB desde huggingface.co, que empieza con su propio botón, y necesita una GPU con unos 4 GB de memoria. Para todas las acciones, añade una clave de API: con una clave gratuita de Gemini en Google AI Studio lleva unos dos minutos, y para un uso normal la cuota gratuita suele bastar.</p>
+    <p class="soft">Ese modelo es más pequeño que los de la nube, así que ProofKey le ofrece la corrección en vivo y Fix grammar, las dos que salieron bien en las mediciones, más Translate con el traductor integrado de Chrome, y guarda el resto de acciones para un proveedor con clave. En Brave o Edge, que no tienen ese modelo, «Free, on this computer» elige un modelo que ProofKey ejecuta dentro del navegador: pulsa Download model (2.4 GB from huggingface.co) en su tarjeta y después Save. Necesita una GPU con unos 4 GB de memoria. Para todas las acciones, añade una clave de API: con una clave gratuita de Gemini en Google AI Studio lleva unos dos minutos, y para un uso normal la cuota gratuita suele bastar.</p>
     <ol class="plain">
       <li>Abre Google AI Studio, entra con cualquier cuenta de Google y pulsa Create API key.</li>
-      <li>En Chrome, pulsa el icono de ProofKey, después Settings, y elige Google Gemini en la lista de proveedores.</li>
+      <li>En Chrome, pulsa el icono de ProofKey, después Settings, y elige Use your AI account y luego Google Gemini (más adelante: + Add provider y Google Gemini en su lista Provider).</li>
       <li>Pega la clave y guarda: el modelo ya viene puesto, gemini-3.5-flash-lite.</li>
-      <li>Abre cualquier sitio con un cuadro de texto, permite ProofKey en él desde el botón de la barra y escribe una frase con errores.</li>
+      <li>Abre cualquier sitio con un cuadro de texto, pulsa el icono de ProofKey, activa Live checking en ese sitio y escribe una frase con errores.</li>
     </ol>
     <div class="note">
       <p>Con una clave gratuita el proveedor puede usar lo que envías para mejorar sus modelos. Lee las condiciones del proveedor que elijas antes de pegar nada sensible.</p>
