@@ -29,7 +29,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico" sizes="32x32">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ProofKey","url":"https://jirulabs.com/proofkey/","description":"Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea, reescrituras y traducción, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.","inLanguage":"es","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://opensource.org/licenses/MIT","installUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","downloadUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","sameAs":["https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","https://microsoftedge.microsoft.com/addons/detail/proofkey/injbhjhfppbonpnnbblclcanmfbjkema","https://github.com/jiru-labs/proofkey"],"image":"https://jirulabs.com/proofkey-icon-512.png","screenshot":["https://jirulabs.com/proofkey-screenshot-1.png","https://jirulabs.com/proofkey-screenshot-2.png","https://jirulabs.com/proofkey-screenshot-3.png","https://jirulabs.com/proofkey-screenshot-4.png"],"publisher":{"@type":"Organization","@id":"https://jirulabs.com/#org","name":"Jiru Labs","url":"https://jirulabs.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ProofKey","url":"https://jirulabs.com/proofkey/","description":"Extensión de Chrome privada, gratuita y de código abierto: corrección gramatical en línea, reescrituras y traducción, enviadas solo al proveedor de IA que configures con tu propia clave, o a un modelo local. Sin backend, sin cuenta, sin telemetría.","inLanguage":"es","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Microsoft Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://opensource.org/licenses/MIT","installUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","downloadUrl":"https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","sameAs":["https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc","https://microsoftedge.microsoft.com/addons/detail/proofkey/injbhjhfppbonpnnbblclcanmfbjkema","https://github.com/jiru-labs/proofkey"],"image":"https://jirulabs.com/proofkey-icon-512.png","screenshot":["https://jirulabs.com/proofkey-screenshot-1.png","https://jirulabs.com/proofkey-screenshot-2.png","https://jirulabs.com/proofkey-screenshot-3.png","https://jirulabs.com/proofkey-screenshot-4.png"],"publisher":{"@type":"Organization","@id":"https://jirulabs.com/#org","name":"Jiru Labs","url":"https://jirulabs.com/"}}</script>
 <style>
   :root {
     --bg:#f6f2ea; --surface:#fffcf7; --ink:#1c1a17; --ink-soft:#4d4943; --ink-faint:#666158;
@@ -252,7 +252,7 @@
   ul.plain, ol.plain { margin:0; padding-left:1.2rem; }
   ul.plain li, ol.plain li { margin:0 0 .6rem; color:var(--ink-soft); }
   .kv { margin:0 0 1.1rem; }
-  .kv b { font:600 .78rem/1 ui-sans-serif,-apple-system,"Segoe UI",system-ui,sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); display:block; margin-bottom:.4rem; }
+  .kv h3 { margin:0 0 .4rem; font:600 .78rem/1 ui-sans-serif,-apple-system,"Segoe UI",system-ui,sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); display:block; }
   .crumb { font:400 .78rem/1 ui-sans-serif,-apple-system,"Segoe UI",system-ui,sans-serif; color:var(--ink-faint); text-decoration:none; display:inline-block; padding:.45rem 0; }
   .crumb:hover { color:var(--accent); }
 </style>
@@ -263,13 +263,13 @@
 <div class="wrap">
 
   <header>
-    <div class="topbar">
+    <nav class="topbar" aria-label="Sitio">
       <a class="crumb" href="/">Jiru Labs /</a>
       <span class="tools">
         <a class="gh" href="https://github.com/jiru-labs" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>
         <a class="lang" href="/en/proofkey/" hreflang="en">English</a>
       </span>
-    </div>
+    </nav>
     <h1>Ayuda privada para escribir, al estilo Grammarly. Tu clave, tu proveedor, tu texto.</h1>
     <p class="lede">ProofKey es una extensión de Chrome gratuita y de código abierto. Subraya los errores mientras escribes y reescribe a petición, como hace Grammarly. La diferencia es adónde va el texto: solo al proveedor de IA que configures con tu propia clave de API, o a un modelo que corra en tu propia máquina. En Google Chrome no necesita ninguna de las dos cosas: arranca con el modelo que Chrome guarda en tu ordenador, sin clave y sin cuenta. No hay ningún servidor nuestro en medio.</p>
     <div class="cta">
@@ -277,8 +277,9 @@
       <a href="https://microsoftedge.microsoft.com/addons/detail/proofkey/injbhjhfppbonpnnbblclcanmfbjkema">Para Microsoft Edge</a>
       <a href="https://github.com/jiru-labs/proofkey">Leer el código en GitHub</a>
     </div>
+    <p class="asof">Edge recibe cada versión tras la revisión de Microsoft, así que puede ir unas versiones por detrás de Chrome.</p>
     <div class="demo">
-      <video width="960" height="560" autoplay muted loop playsinline preload="metadata"
+      <video width="960" height="560" autoplay muted loop playsinline controls preload="metadata"
              poster="/proofkey-demo-poster.webp" aria-label="Un borrador escrito en un compositor; aparecen subrayados; se aplica una corrección desde la tarjeta; un atajo de teclado corrige el resto.">
         <source src="/proofkey-demo.webm" type="video/webm">
         <source src="/proofkey-demo.mp4" type="video/mp4">
@@ -310,13 +311,13 @@
   <section>
     <h2>Dónde funciona hoy</h2>
     <p class="soft">Todo lo de esta lista se probó a mano, en un navegador real, sobre una versión publicada. El resto está sin probar, que significa que nadie lo ha comprobado, no que esté roto.</p>
-    <div class="kv"><b>Sitios</b>
+    <div class="kv"><h3>Sitios</h3>
       <p class="soft">WhatsApp Web, Gmail, Telegram Web, Outlook y Hotmail, Tuta, Reddit, X.</p>
       <p class="soft">iCloud Mail e Infomaniak Mail funcionan tras permitir un origen extra, porque su editor vive dentro de un marco en otro dominio. ProofKey ofrece ese origen cuando el cursor entra ahí.</p>
       <p class="soft">Google Docs no está soportado: pinta el texto en un canvas y no hay nada que subrayar.</p>
     </div>
-    <div class="kv"><b>Proveedores</b>
-      <p class="soft">Sin clave: el modelo integrado de Chrome (Gemini Nano), para la corrección en vivo y Fix grammar, medido en Google Chrome 153 en un portátil; desde la 0.1.30, también Translate, con el traductor integrado de Chrome (32 de 32 pruebas en cuatro pares de idiomas). Brave lo desactiva, así que allí ProofKey puede ejecutar un modelo dentro del navegador (Qwen3.5 4B en la GPU, con WebGPU): medido en Brave en Windows con una GPU AMD de 8 GB, sacó 13,0/14 en la corrección en vivo, lo mismo que el de Chrome. Se le ofrecen la corrección en vivo, Fix grammar, las viñetas y Translate.</p>
+    <div class="kv"><h3>Proveedores</h3>
+      <p class="soft">Sin clave: el modelo integrado de Chrome (Gemini Nano), para la corrección en vivo y Fix grammar, medido en Google Chrome 153 en un portátil; desde la 0.1.30, también Translate, con el traductor integrado de Chrome (32 de 32 pruebas en cuatro pares de idiomas, en Google Chrome 158). Brave lo desactiva, así que allí ProofKey puede ejecutar un modelo dentro del navegador (Qwen3.5 4B en la GPU, con WebGPU): medido en Brave en Windows con una GPU AMD de 8 GB, sacó 13,0/14 en la corrección en vivo, lo mismo que el de Chrome. Se le ofrecen la corrección en vivo, Fix grammar, las viñetas y Translate.</p>
       <p class="soft">Medidos con claves reales: Google Gemini, xAI (Grok), OpenRouter, OpenCode Go. Medidos en tu propio ordenador: un servidor llama.cpp con tres modelos de principio a fin, y Ollama con gemma4:e4b, el modelo que ProofKey le propone.</p>
       <p class="soft">Los otros 30 presets, Anthropic, OpenAI, Mistral, Groq, LM Studio y el resto, recorren el mismo código que algo ya probado, pero nadie los ha ejecutado todavía.</p>
     </div>
@@ -327,7 +328,7 @@
 
   <section>
     <h2>Cómo empezar</h2>
-    <p class="soft">En Google Chrome no hay nada en lo que registrarse. Settings se abre al instalar, con el modelo integrado de Chrome ya elegido.</p>
+    <p class="soft">En Google Chrome no hay nada en lo que registrarse. Settings se abre al instalar y hace una sola pregunta: elige «Free, on this computer» para el modelo integrado de Chrome.</p>
     <ol class="plain">
       <li>En la tarjeta Chrome built-in AI, pulsa Download model. Chrome lo descarga una vez, unos 4 GB.</li>
       <li>Cuando la tarjeta diga Ready, abre cualquier sitio con un cuadro de texto, permite ProofKey en él desde el botón de la barra y escribe una frase con errores.</li>
