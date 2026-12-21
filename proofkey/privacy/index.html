@@ -254,9 +254,9 @@
   <main id="main">
 
   <section class="policy">
-<!-- from https://github.com/jiru-labs/proofkey/blob/b1fd4b2/PRIVACY.md -->
+<!-- from https://github.com/jiru-labs/proofkey/blob/8f985e0/PRIVACY.md -->
 <div class="markdown-heading"><h1 class="heading-element">Privacy Policy</h1></div>
-<p><strong>Last updated: 20 December 2026</strong></p>
+<p><strong>Last updated: 21 December 2026</strong></p>
 <p>ProofKey is a browser extension published by Jiru Labs. This policy describes
 what it does with your data. It is short because the extension does very little.</p>
 <div class="markdown-heading"><h2 class="heading-element">The short version</h2></div>
@@ -299,6 +299,8 @@ site where ProofKey is enabled.</p>
 <li>your API keys and connection settings (base URL, model, headers);</li>
 <li>your actions and their prompts, including any you wrote;</li>
 <li>your keyboard shortcuts and the list of origins they run on;</li>
+<li>the sites you switched live checking on for, and the frames you allowed
+inside them;</li>
 <li>your writing profile: style guide, terms never to flag, first language,
 and the regional variety you chose for English or Spanish, if any;</li>
 <li>if you downloaded the in-browser model, its files, in the browser's storage
@@ -333,9 +335,11 @@ whether you would leave a rating in the Chrome Web Store — and it is never sen
 anywhere. Clicking <strong>Rate ProofKey</strong> opens the store's reviews page in a new
 tab; nothing else happens, and ignoring it means it is not asked again.</p>
 <p>Also in <code>chrome.storage.local</code>: which "New in ProofKey" notes this computer has
-shown, and when the last one was (<code>src/core/news.ts</code>). The notes are part of the
-extension itself — nothing is fetched to show one — and this list exists only so
-each is shown once, at most one a day, and never to a fresh install. It is never
+shown, and when the last one was (<code>src/core/news.ts</code>); on <code>main</code>, not yet in a
+release, also which shown note's button has not been pressed yet, so that
+button works once and no other message can stand in for it. The notes are part
+of the extension itself — nothing is fetched to show one — and this list exists
+only so each is shown once, at most one a day, and never to a fresh install. It is never
 sent anywhere.
 One note points to the report forms: its <strong>Report</strong> button opens GitHub's site
 report form in a new tab, with only the ProofKey version filled in — not the
@@ -442,7 +446,9 @@ on.</p>
 <div class="markdown-heading"><h2 class="heading-element">Contact</h2></div>
 <p>Questions, or a privacy problem to report:
 <a href="https://github.com/jiru-labs/proofkey/issues">open an issue</a>, or email
-<code>info@jirulabs.com</code> if you would rather not do it in public.</p>
+<code>info@jirulabs.com</code> if you would rather not do it in public. A security
+vulnerability, such as a way for a page to reach your key, goes privately
+through GitHub, as <a href="https://github.com/jiru-labs/proofkey/blob/main/SECURITY.md">SECURITY.md</a> describes.</p>
 <p>The extension is open source and MIT licensed. If you would rather verify this
 policy than trust it, the code is at
 <a href="https://github.com/jiru-labs/proofkey">github.com/jiru-labs/proofkey</a>.</p>
